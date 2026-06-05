@@ -1,0 +1,101 @@
+{
+  "project_name": "Royal Barber",
+  "theme": "Dark",
+  "archetype": "5 (Luxury)",
+  "color_palette": {
+    "background": "#050505",
+    "surface": "#121212",
+    "surface_glass": "rgba(18, 18, 18, 0.7)",
+    "primary": "#C5A059",
+    "primary_hover": "#D4AF37",
+    "text_main": "#F5F5F5",
+    "text_muted": "#A1A1AA",
+    "border": "rgba(197, 160, 89, 0.2)",
+    "border_light": "rgba(255, 255, 255, 0.1)"
+  },
+  "typography": {
+    "headings": {
+      "family": "Playfair Display",
+      "weights": ["400", "500", "600"],
+      "usage": "Use for all H1, H2, H3 tags. Essential for the luxury, editorial feel.",
+      "tracking": "tracking-tight for large headings"
+    },
+    "body": {
+      "family": "Manrope",
+      "weights": ["300", "400", "500"],
+      "usage": "Use for paragraphs, buttons, small text, and UI elements. Clean and legible.",
+      "tracking": "tracking-normal to tracking-wide for small labels"
+    }
+  },
+  "spacing_and_layout": {
+    "general": "Generous spacing. Use py-24 or py-32 for section padding to give breathing room. Mobile-first responsive.",
+    "containers": "Max-width screen-xl for main content. Use px-6 md:px-12 for container padding.",
+    "borders": "Minimalist sharp edges. Use rounded-none or rounded-sm. Borders should be thin 1px lines using the border or border_light colors.",
+    "grid": "Use bento-style grids for gallery, and standard CSS Grid for services/pricing with gap-8 or gap-12."
+  },
+  "surfaces": {
+    "header": "Crystal Glass variant: backdrop-blur-xl bg-[#050505]/80 with a 1px delicate bottom border (border-white/10).",
+    "cards": "Flat background (#121212), 1px subtle border (border-white/10 or gold/20). On hover, border color darkens/glows slightly gold."
+  },
+  "animations": {
+    "scroll": "Use framer-motion for scroll-triggered animations (whileInView). Subtle fade-in and slide-up (y: 30, opacity: 0 to y: 0, opacity: 1, duration: 0.6s).",
+    "hover": "Interactive elements should have transition-all duration-300. Buttons scale slightly or change background to gold.",
+    "page": "Smooth scrolling using lenis library is recommended."
+  },
+  "components_instructions": {
+    "navigation": "Sticky header (z-50). Logo text 'ROYAL BARBER' in Playfair Display with a Scissors icon. Desktop links visible, mobile hamburger menu.",
+    "hero": "Full viewport height (min-h-screen). Background image of luxury barber interior with a heavy dark overlay (bg-black/60) to ensure text contrast. H1: 'Prémiový barber shop v Praze'. Subtitle: 'Moderní střihy, úprava vousů a profesionální péče pro každého muže.'. Two large CTAs: Primary (Rezervovat termín) in solid gold, Secondary (Zavolat) in outline gold.",
+    "services": "4 items: 'Pánský střih', 'Úprava vousů', 'Střih + vousy', 'Holení břitvou'. Display in a clean grid of cards with subtle icons and borders.",
+    "pricing": "Menu style list. Left: Service Name, Right: Price (550 Kč, 300 Kč, 750 Kč, 400 Kč). Use a dotted line or flex-grow space between name and price. Prices in gold.",
+    "reviews": "Carousel or 3-column grid. 3 realistic 5-star reviews. Use 5 gold stars (lucide-react Star, fill-current). Text should be italicized Playfair Display.",
+    "gallery": "Grid layout containing 6 images (2 columns mobile, 3 columns desktop). Images should be greyscale with color reveal on hover, or full color with subtle scale up on hover.",
+    "contact_and_hours": "Split section. Left: Contact info (Phone, Email, Address). Right: Opening hours (Po-Pá 9:00-19:00, So 10:00-16:00). Typography should be large and clear.",
+    "footer": "Simple bottom bar. Social links (Instagram, Facebook), copyright text. Very clean."
+  },
+  "media_urls": {
+    "hero": [
+      {
+        "url": "https://images.pexels.com/photos/9146943/pexels-photo-9146943.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "category": "hero",
+        "description": "Spacious luxury barber shop interior"
+      }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.pexels.com/photos/32329615/pexels-photo-32329615.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "category": "gallery",
+        "description": "Haircut"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1599351431202-1e0f0137899a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNzl8MHwxfHNlYXJjaHwzfHxiYXJiZXIlMjBoYWlyY3V0JTIwbWVufGVufDB8fHx8MTc4MDY3NDgwMnww&ixlib=rb-4.1.0&q=85",
+        "category": "gallery",
+        "description": "Barber working"
+      },
+      {
+        "url": "https://images.pexels.com/photos/8867542/pexels-photo-8867542.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "category": "gallery",
+        "description": "Straight razor shave"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1503951914875-452162b0f3f1?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNzl8MHwxfHNlYXJjaHwxfHxiYXJiZXIlMjBoYWlyY3V0JTIwbWVufGVufDB8fHx8MTc4MDY3NDgwMnww&ixlib=rb-4.1.0&q=85",
+        "category": "gallery",
+        "description": "Man in barber chair"
+      },
+      {
+        "url": "https://images.pexels.com/photos/9992819/pexels-photo-9992819.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "category": "gallery",
+        "description": "Beard trim"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1647140655214-e4a2d914971f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNzl8MHwxfHNlYXJjaHwyfHxiYXJiZXIlMjBoYWlyY3V0JTIwbWVufGVufDB8fHx8MTc4MDY3NDgwMnww&ixlib=rb-4.1.0&q=85",
+        "category": "gallery",
+        "description": "Haircut details"
+      }
+    ]
+  },
+  "icon_library": "lucide-react",
+  "testing_attributes": {
+    "rule": "All interactive elements and key informational elements MUST include a data-testid attribute.",
+    "convention": "kebab-case, role-based (e.g., data-testid='hero-reservation-button', data-testid='contact-phone-link')."
+  }
+}
